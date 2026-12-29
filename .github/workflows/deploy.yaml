@@ -21,7 +21,7 @@ jobs:
         uses: actions/checkout@v7.0.1
 
       - name: Setup pnpm
-        uses: threeal/setup-pnpm-action@v2.0.0
+        uses: threeal/setup-pnpm-action@v2.1.1
 
       - name: Install Dependencies
         run: pnpm install
@@ -30,10 +30,10 @@ jobs:
         run: pnpm typedoc
 
       - name: Upload Documentation
-        uses: actions/upload-pages-artifact@v5.0.0
+        uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: docs
 
       - name: Deploy Documentation
         id: deploy-docs
-        uses: actions/deploy-pages@v5.0.0
+        uses: actions/deploy-pages@v5.0.1
